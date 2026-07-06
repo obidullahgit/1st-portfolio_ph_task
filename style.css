@@ -1,0 +1,14 @@
+nav {
+    background-color:#fff8f3FF;
+    display: flex;
+    border: 1px solid red;
+    
+}
+
+nav ul {
+    list-style: none;
+}
+ nav ul a{
+    text-decoration: none;
+    display: inline;
+ }
